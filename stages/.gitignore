@@ -1,0 +1,10 @@
+*~
+*.xsm
+*.temp
+*.o
+*xsm
+.DS_Store
+.vscode/
+stage27/*
+modi*
+trash

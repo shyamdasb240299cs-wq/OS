@@ -1,0 +1,18 @@
+load --os /home/shyam/myexpos/stages/stage18/os_startup.xsm
+load --idle /home/shyam/myexpos/stages/stage18/idle.xsm
+load --init /home/shyam/myexpos/stages/stage18/init.xsm
+load --module 0 /home/shyam/myexpos/stages/stage18/res_mod0.xsm
+load --module 1 /home/shyam/myexpos/stages/stage18/procss_mod1.xsm
+load --module 2 /home/shyam/myexpos/stages/stage18/mem_mod2.xsm
+load --module 4 /home/shyam/myexpos/stages/stage18/dev_mod4.xsm
+load --module 5 /home/shyam/myexpos/stages/stage18/scheduler_mod5.xsm
+load --module 7 /home/shyam/myexpos/stages/stage18/boot_mod7.xsm
+load --exhandler /home/shyam/myexpos/stages/stage18/exhandler.xsm
+load --library /home/shyam/myexpos/expl/library.lib
+load --int=timer /home/shyam/myexpos/stages/stage18/timer.xsm
+load --int=disk /home/shyam/myexpos/stages/stage18/disk.xsm
+load --int=console /home/shyam/myexpos/stages/stage18/console.xsm
+load --int=6 /home/shyam/myexpos/stages/stage18/read_int6.xsm
+load --int=7 /home/shyam/myexpos/stages/stage18/write_int7.xsm
+load --int=9 /home/shyam/myexpos/stages/stage18/exec_int9.xsm
+load --int=10 /home/shyam/myexpos/stages/stage18/exit_int10.xsm

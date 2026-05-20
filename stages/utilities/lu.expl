@@ -1,0 +1,18 @@
+int main()
+{
+	decl
+		int id,t;
+        string username;
+	enddecl
+	begin
+        id = 0;
+        while (id < 16) do
+            t = exposcall("Getuname",id);
+            if(t > 0) then
+                write(t);
+            endif;
+            id = id + 1;
+        endwhile;
+		return 0;
+	end
+}
